@@ -4,10 +4,10 @@ Reference implementations for uploading files to [TriplyDB](https://triplydb.com
 
 ## Implementations
 
-| Language | Status | Directory |
-|----------|--------|-----------|
-| [Java](./java/) | Reference only (TUS library compatibility issue) | `java/` |
-| [Python](./python/) | Fully working | `python/` |
+| Language |  Directory |
+|----------|-----------|
+| [Java](./java/) | `java/` |
+| [Python](./python/)  | `python/` |
 
 ## Workflow
 
